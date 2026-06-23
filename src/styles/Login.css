@@ -1,0 +1,122 @@
+.login-container{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#f1f5f9;
+
+}
+
+
+
+.login-card{
+
+background:white;
+
+padding: 90px;
+
+width: 350px;
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+text-align:center;
+
+}
+
+.submit-btn {
+  background-color: #1a237e;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #283593;
+}
+
+.submit-btn:active {
+  background-color: #0d1b6e;
+}
+
+
+
+.login-card h1{
+
+color:#0f172a;
+
+}
+
+
+
+.login-card h2{
+
+color:black;
+
+margin-bottom:25px;
+
+font-weight: bolder;
+
+}
+
+
+
+.login-card input{
+
+width:90%;
+
+padding:12px;
+
+margin:10px;
+
+border-radius:8px;
+
+border:1px solid #cbd5e1;
+
+}
+
+
+
+.login-card button{
+
+width:95%;
+
+padding:12px;
+
+background:#1d4ed8;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+
+
+.login-card button:hover{
+
+background:#1e40af;
+
+}
+
+.h2{
+    font-weight: bolder;
+}
